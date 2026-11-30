@@ -2,12 +2,12 @@
   "payload": {
     "schemaVersion": 1,
     "channel": "stable",
-    "version": "0.3.10",
-    "commit": "f6b505eab48d0e9419fcdfccff068bea23ac68b4",
-    "publishedAt": "2026-11-30T22:59:52.171Z",
+    "version": "0.3.11",
+    "commit": "f39248c6cbbc71f22dfa4025bbe32be0bc732b6e",
+    "publishedAt": "2026-11-30T23:10:36.280Z",
     "entry": "index.html",
-    "bundleUrl": "https://raw.githubusercontent.com/Team-Porygon-PokeMMO/porysite-overlay-releases/main/android-web-bundles/bundles/0.3.10-f6b505eab48d.zip",
-    "bundleSha256": "f379c46b9076d0ec180caf64523267812110d1fb63dbb185500ebf98ffb86f7b",
+    "bundleUrl": "https://raw.githubusercontent.com/Team-Porygon-PokeMMO/porysite-overlay-releases/main/android-web-bundles/bundles/0.3.11-f39248c6cbbc.zip",
+    "bundleSha256": "1b632ff657df85d9b69b256ac7507b0fd095c318585fa8b6669ae42093a7a577",
     "native": {
       "minAppVersion": "0.3.0",
       "minBridgeVersion": 1
@@ -39,11 +39,6 @@
         "bytes": 297
       },
       {
-        "path": "assets/index-C4fwoXPz.js",
-        "sha256": "651c235034f49cc3551c7169490d064e91497f084a83978ebfca424137228312",
-        "bytes": 1010183
-      },
-      {
         "path": "assets/index-C73MnmXy.js",
         "sha256": "c9a091d7c182f6edde9a9f94d06f1d1abb74deec30de7133704bccd71cf76f88",
         "bytes": 2208
@@ -57,6 +52,11 @@
         "path": "assets/index-CSowsFI4.js",
         "sha256": "5ea47b6ea5484d4640d63791d93a4be0defa02d1febfe4e432d6a17c57018419",
         "bytes": 318
+      },
+      {
+        "path": "assets/index-DDlkbFq-.js",
+        "sha256": "4c950d99564fdec8e9522163199e42bb86501c3d2e5a7bf224e733201772b78e",
+        "bytes": 1010183
       },
       {
         "path": "assets/window-klQQ2X45.js",
@@ -4360,13 +4360,13 @@
       },
       {
         "path": "index.html",
-        "sha256": "05e6ddcb3334fa7ccf3981fe509c4918d52033069cdb1922f1645763df6068a1",
+        "sha256": "fe98d84d4c327bb87590f715eedab67d661fb621011729b1cbbae0bb70efb51e",
         "bytes": 406
       }
     ]
   },
   "signature": {
     "alg": "SHA256withRSA",
-    "value": "RJvXsywdL1eFnVRMDUDnvU1bnKlxeEen9ats5GUgy1TfoR0Qy49bQ6wM865a0Nuc19PfcSWO+le3ENeBYY1GkYwjDyiR+a+DjGwToLIl7otKa6N56Hx60lMrgik82Oy6QTellAW8Eg6Hls7Xd/vZiznC868w4F7pMukP7inL1kbWUVIcR7nd8R4XS1ea4SpCfv+xBv/XcvP4heJjwX6VsTlokczjnYSpwHgAjILUZhsS9Go4keqFgdZYmInsNB940D4oFb0bz/97SgqlRivVnU4NHrrBQHdQpI5S2n/rfkyUJ3iMemwH3uWW1kmEsD9q3bgsae412JLHxcL1a+Uy3A=="
+    "value": "WlDryoplqwQMsiHRPeyWUrefvOYUpZdBa/A4/upqgdsPjYFggnfKYxAuOipRFMToH9wfyMVRSv+qG5vrZF++NQEWvyzFaW7QSXsT9fOG3msoUTljLlkG/c6oY8xsC6ewVCoJPJ20M71aVqyLZhZVM2LKiNIJf6BClPGsATb9Nr8wP/BpVG9wO/P0u7iAbOiUaqWE9WglnKU5rsfzbIOe18JqvuVAQNw547mNTDzxK0cD33LzT54ehHjLakrVKOM6JbHJMJ329d8yxHwObO72jTPHNmz6tk3kYcqpaC5Z6z88FwSsQ36wFKSP+iTBlfirRnXiM1VxfD1mUVVpkkaWWg=="
   }
 }
