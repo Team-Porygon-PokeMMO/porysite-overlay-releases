@@ -3,11 +3,11 @@
     "schemaVersion": 1,
     "channel": "stable",
     "version": "0.3.9",
-    "commit": "e0a3d15c1e56a7ddb096e8f0eb5a26b14961b901",
-    "publishedAt": "2026-11-30T17:42:06.912Z",
+    "commit": "9a8b6232db9bc2b200949236da775d5e4ab58db8",
+    "publishedAt": "2026-11-30T17:53:10.194Z",
     "entry": "index.html",
-    "bundleUrl": "https://raw.githubusercontent.com/Team-Porygon-PokeMMO/porysite-overlay-releases/main/android-web-bundles/bundles/0.3.9-e0a3d15c1e56.zip",
-    "bundleSha256": "7eec524f1975b52e7d673f3499960a9e94a865cb286faf4062e304fbd61c9123",
+    "bundleUrl": "https://raw.githubusercontent.com/Team-Porygon-PokeMMO/porysite-overlay-releases/main/android-web-bundles/bundles/0.3.9-9a8b6232db9b.zip",
+    "bundleSha256": "a5253c3edae61195dbded1e5d81bc1c82725470a99dee8469b55d8e5180e5fef",
     "native": {
       "minAppVersion": "0.3.0",
       "minBridgeVersion": 1
@@ -29,9 +29,9 @@
         "bytes": 301
       },
       {
-        "path": "assets/index-BlOGV1sK.js",
-        "sha256": "0e9e3e59b5365ae7aa512e8cc1a37998f2521fe12713c6934f65ca9badd5351a",
-        "bytes": 994103
+        "path": "assets/index-BKp4xM3x.js",
+        "sha256": "7ec8951f64f2367f5bf8b8256400947afbc0f22cfde2570daf3c5f9b10f16996",
+        "bytes": 994749
       },
       {
         "path": "assets/index-ByiZRLl6.js",
@@ -54,8 +54,8 @@
         "bytes": 318
       },
       {
-        "path": "assets/index-PxZcsj2Z.css",
-        "sha256": "28873834fa28c7c2e50df9ecb532e48eda6afd22645820fb9eece1855bc0133e",
+        "path": "assets/index-KLadDQZ4.css",
+        "sha256": "378ef5cf765a2a5d917df177cbfcd2a53c183edd1719600187dfb72640db3102",
         "bytes": 42231
       },
       {
@@ -4360,13 +4360,13 @@
       },
       {
         "path": "index.html",
-        "sha256": "d29c2a58a61512da987848460377fd563d141d82daf82c064d9d3d32666cd737",
+        "sha256": "dfdd03db533076941aaf8166f762befabf2c7c730002e1cad5c179eff73ecace",
         "bytes": 406
       }
     ]
   },
   "signature": {
     "alg": "SHA256withRSA",
-    "value": "ED3qfDonlkNtl0CSzFl09s4n9zMqk6fw/NjKouEalq0/vy8ihlxegs98vq0Y6UlwShYteEdkQrj+rjnCczRSIGk23wpnHqIOUJ8WTUUqG4QEOYpFhVoFtyp2rypKZjjYoqguqO31/R8fap7hA/Y4buKhpvBK0pnj6t3yM2ueV/M5q8aJjuMbP1vlWFiyuZx9eSgHoKSy2uiBbT3Ucc82dxCYWoKohxAblcMIJETB2MBA0iQ2mky1wfCjmMfKOQalPagFTMvNPON9qPFiyxh3QGxabb8YPr9l4BPUMJobR2eJHKp8ffguR3BZZ+TcTK+TZcNU1HDiVbLJpiCsksegYw=="
+    "value": "TU+9ef55fd2RY6DIc8XCWqxrN/tCyQoEsjjlLWZtO+m/kRiS7R8nvqtQELyhSdwF0Lu/SpekQ5eAjVSZj3zwek4pzuszIGtx7kraQmVLl/3w6ruJR/VT7AbF7w0sZygi8uEXvsRWGj3zgOKAqmtUd4l6RcjF4as/TOYPNjSlvcrNURYbovvwjpAobWFyJdroi25rCCiF3/KeBFUbcTdsHip/qyWKUUslS4pzuQVZjtx3c33yYULaK22h1pLTqVFkVCFnfuEoADhSVhryD2qT0O+zQXbDXgZM/TJmbSFTcEQDvXJQOq273Uy4SqmuPBwAncUnBKZDyFi+1+CGKfdIKQ=="
   }
 }
