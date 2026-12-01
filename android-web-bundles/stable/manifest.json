@@ -2,12 +2,12 @@
   "payload": {
     "schemaVersion": 1,
     "channel": "stable",
-    "version": "0.3.11",
-    "commit": "f39248c6cbbc71f22dfa4025bbe32be0bc732b6e",
-    "publishedAt": "2026-11-30T23:10:36.280Z",
+    "version": "0.3.12",
+    "commit": "a0eb0273fdb86acc6a73c45b9b3d327910152844",
+    "publishedAt": "2026-12-01T00:30:50.375Z",
     "entry": "index.html",
-    "bundleUrl": "https://raw.githubusercontent.com/Team-Porygon-PokeMMO/porysite-overlay-releases/main/android-web-bundles/bundles/0.3.11-f39248c6cbbc.zip",
-    "bundleSha256": "1b632ff657df85d9b69b256ac7507b0fd095c318585fa8b6669ae42093a7a577",
+    "bundleUrl": "https://raw.githubusercontent.com/Team-Porygon-PokeMMO/porysite-overlay-releases/main/android-web-bundles/bundles/0.3.12-a0eb0273fdb8.zip",
+    "bundleSha256": "e2cb44dae386bf1ca1a9696b158b97d6fd69e10863f0275c794cf5e557acd845",
     "native": {
       "minAppVersion": "0.3.0",
       "minBridgeVersion": 1
@@ -29,11 +29,6 @@
         "bytes": 301
       },
       {
-        "path": "assets/index-BM0b-S36.css",
-        "sha256": "3b3750501387c9e07e60ab65f322422f0a4196799d307c5f690946d961020295",
-        "bytes": 45561
-      },
-      {
         "path": "assets/index-ByiZRLl6.js",
         "sha256": "e8508b5622b59b651d90f17c566d112a55be11a1312338d08e730e21393284a2",
         "bytes": 297
@@ -49,14 +44,19 @@
         "bytes": 1281
       },
       {
+        "path": "assets/index-CjTW0jeV.js",
+        "sha256": "56651b3aa0e6718c8ff2a1caff4442266f50342bf8f435f95a1c1c2d9e9e98fc",
+        "bytes": 1012800
+      },
+      {
         "path": "assets/index-CSowsFI4.js",
         "sha256": "5ea47b6ea5484d4640d63791d93a4be0defa02d1febfe4e432d6a17c57018419",
         "bytes": 318
       },
       {
-        "path": "assets/index-DDlkbFq-.js",
-        "sha256": "4c950d99564fdec8e9522163199e42bb86501c3d2e5a7bf224e733201772b78e",
-        "bytes": 1010183
+        "path": "assets/index-DinIOwsp.css",
+        "sha256": "792a112fba8e4bd1fd186d26a518c279a2e065e0a8d21b47d42536dbb486f0b6",
+        "bytes": 45632
       },
       {
         "path": "assets/window-klQQ2X45.js",
@@ -4360,13 +4360,13 @@
       },
       {
         "path": "index.html",
-        "sha256": "fe98d84d4c327bb87590f715eedab67d661fb621011729b1cbbae0bb70efb51e",
+        "sha256": "3ed485f8e9f37c24029bbc9558745f8727b1c79f962ec29ea34e8168b62a0df0",
         "bytes": 406
       }
     ]
   },
   "signature": {
     "alg": "SHA256withRSA",
-    "value": "WlDryoplqwQMsiHRPeyWUrefvOYUpZdBa/A4/upqgdsPjYFggnfKYxAuOipRFMToH9wfyMVRSv+qG5vrZF++NQEWvyzFaW7QSXsT9fOG3msoUTljLlkG/c6oY8xsC6ewVCoJPJ20M71aVqyLZhZVM2LKiNIJf6BClPGsATb9Nr8wP/BpVG9wO/P0u7iAbOiUaqWE9WglnKU5rsfzbIOe18JqvuVAQNw547mNTDzxK0cD33LzT54ehHjLakrVKOM6JbHJMJ329d8yxHwObO72jTPHNmz6tk3kYcqpaC5Z6z88FwSsQ36wFKSP+iTBlfirRnXiM1VxfD1mUVVpkkaWWg=="
+    "value": "DS30wvmgsS/JC4yOfsAtInshgyJqdSdcFBikqnMKTTZcKOdOwgf0mhS033lmKnBA4e+JvdmLoyqdExmcuIB2KSfHweYl3+HRXozyRA+PkswHiCYN/EPL3Zzfi3xo+8lGIopmwrO/G2Bv7iXvxCjD0OvwlcCZoslRIy8dJPfRl7uEk1srjWZQCDx7SFj+W/ESQ0tLg8+vb5zCmdMr2NAgpQYRgpYVgvlfOTW2hC3TO0+ZLnBwku5TJ/aThsEP1brxXxkaXvaNeSdRtukCiZ8MnAEhjI8YDx+GLXT4m+qsKEglJ6mmjYsbJuWrneLiD8TjdQhpzU8RFJcxAOZFRP3cDw=="
   }
 }
